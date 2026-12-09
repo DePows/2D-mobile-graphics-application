@@ -61,7 +61,7 @@ Player has collided with the lecture hall, and the current lecture has ended.
 Lecture has started
 ```
 
-This shows the three `StudentWithStrategy` objects picking strategies, the world size taken from the map (`W <width> , <height>`), lectures starting on their own, and a player/lecture-hall collision ending a lecture. A screenshot of the same run shows the full layout inside the iPad frame: the west buttons (Move, Stop, Turn Left, Turn Right, Change Strategies, Pause, Change Position), the red-bordered map with blue and green squares, blue circles, red triangles (the player filled) and hall names, the east status labels, and the message box at the bottom (e.g. "StudentHappy has collided with a water dispenser."). Keyboard, button, mouse-selection, pause, pan and zoom input were not exercised in this run; use the checks below for those.
+This shows the three `StudentWithStrategy` objects picking strategies, the world size taken from the map (`W <width> , <height>`), lectures starting on their own, and a player/lecture-hall collision ending a lecture. The full layout inside the iPad frame includes: the west buttons (Move, Stop, Turn Left, Turn Right, Change Strategies, Pause, Change Position), the red-bordered map with blue and green squares, blue circles, red triangles (the player filled) and hall names, the east status labels, and the message box at the bottom (e.g. "StudentHappy has collided with a water dispenser."). Keyboard, button, mouse-selection, pause, pan and zoom input were not exercised in this run; use the checks below for those.
 
 Other messages the code prints on input (from the source):
 
