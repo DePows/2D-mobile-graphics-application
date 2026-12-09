@@ -1,6 +1,6 @@
 # SacRun
 
-SacRun is a Codename One (CN1) 2D campus game written for CSC 133 at Sacramento State (assignment 4 of 4, each assignment built on the last until this final version, package `com.csus.csc133`). You steer a student around a map with the keyboard or on-screen buttons, reaching lecture halls before randomly starting lectures run out, while hydration and water intake change over time. Other students, including ones with swappable movement strategies, wander the map and stop to talk when they collide. The map is drawn in local object space through a viewing transformation (VTM), and the GUI supports pause, click-to-select, moving the selected object while paused, drag-to-pan, and pinch-to-zoom.
+SacRun is a Codename One (CN1) 2D campus game written for CSC 133 at Sacramento State (assignment 4 of 4, each assignment built on the last until this final version, package `com.csus.csc133`). It is a simulated mobile application running on the CN1 desktop simulator. You steer a student around a map with the keyboard or on-screen buttons, reaching lecture halls before randomly starting lectures run out, while hydration and water intake change over time. Other students, including ones with swappable movement strategies, wander the map and stop to talk when they collide. The map is drawn in local object space through a viewing transformation (VTM), and the GUI supports pause, click-to-select, moving the selected object while paused, drag-to-pan, and pinch-to-zoom.
 
 Author: Rowan Diepenbrock
 
